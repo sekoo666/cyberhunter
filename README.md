@@ -46,7 +46,7 @@ into a single, unified toolkit.
 - Linux / Windows / macOS  
 - Chrome or Firefox browser  
 
-### Steps
+###Steps
 ```bash
 # Clone the repository
 git clone https://github.com/sekoo666/cyberhunter.git
@@ -57,6 +57,8 @@ pip install -r requirements.txt
 
 # Run the application
 python main.py
+
+---
 
 🖥️ Usage
 
@@ -79,6 +81,7 @@ Advanced Features
     Relationship graph visualization.
 
     Export intelligence reports (PDF, CSV, JSON).
+---
 
 📂 Project Structure
 
