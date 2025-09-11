@@ -1,0 +1,49 @@
+version: '3.8'
+
+services:
+  cyberhunter:
+    build: .
+    container_name: cyberhunter-osint-pro
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
+      - ./exports:/app/exports
+      - ./logs:/app/logs
+      - ./graphs:/app/graphs
+    environment:
+      - CYBERHUNTER_ENV=production
+      - PYTHONUNBUFFERED=1
+    depends_on:
+      - tor
+    networks:
+      - cyberhunter-network
+
+  tor:
+    image: dperson/torproxy
+    container_name: cyberhunter-tor
+    ports:
+      - "9050:9050"
+      - "9051:9051"
+    volumes:
+      - ./Tor/data:/var/lib/tor
+    networks:
+      - cyberhunter-network
+
+  database:
+    image: sqlite:latest
+    container_name: cyberhunter-db
+    volumes:
+      - ./data:/data
+    networks:
+      - cyberhunter-network
+
+networks:
+  cyberhunter-network:
+    driver: bridge
+
+volumes:
+  cyberhunter-data:
+  cyberhunter-exports:
+  cyberhunter-logs:
+  cyberhunter-graphs:

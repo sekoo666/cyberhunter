@@ -1,0 +1,13 @@
+{
+  "log_level": "INFO",
+  "enable_voice": true,
+  "enable_ai_summarizer": true,
+  "enable_ai_classifier": true,
+  "max_concurrent_tasks": 20,
+  "cache_ttl": 3600,
+  "dark_mode": false,
+  "search_engines": true,
+  "social_media": true,
+  "data_sources": true,
+  "osint_sites": true
+}

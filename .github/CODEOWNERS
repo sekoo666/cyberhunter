@@ -1,0 +1,51 @@
+# CyberHunter OSINT Pro - Code Owners
+# ملف مالكي الكود - Code owners file
+
+# المالكون العامون - Global owners
+* @cyberhunter-team
+
+# ملفات التكوين - Configuration files
+/.github/ @cyberhunter-team
+/.gitignore @cyberhunter-team
+/.pre-commit-config.yaml @cyberhunter-team
+/.editorconfig @cyberhunter-team
+/pyproject.toml @cyberhunter-team
+/setup.py @cyberhunter-team
+/requirements.txt @cyberhunter-team
+/pytest.ini @cyberhunter-team
+
+# ملفات Docker - Docker files
+/Dockerfile @cyberhunter-team
+/docker-compose.yml @cyberhunter-team
+/.dockerignore @cyberhunter-team
+
+# ملفات التوثيق - Documentation files
+/README.md @cyberhunter-team
+/CHANGELOG.md @cyberhunter-team
+/CONTRIBUTING.md @cyberhunter-team
+/LICENSE @cyberhunter-team
+
+# ملفات التثبيت والتشغيل - Installation and run files
+/install.py @cyberhunter-team
+/run.py @cyberhunter-team
+/Makefile @cyberhunter-team
+
+# ملفات البيئة - Environment files
+/env.example @cyberhunter-team
+
+# مجلد الاختبارات - Tests directory
+/tests/ @cyberhunter-team
+
+# الملف الرئيسي - Main file
+/main.py @cyberhunter-team
+
+# مجلد cyberhunter - Main package
+/cyberhunter/ @cyberhunter-team
+
+# ملفات البيانات - Data files
+/data/ @cyberhunter-team
+/exports/ @cyberhunter-team
+/logs/ @cyberhunter-team
+/graphs/ @cyberhunter-team
+/temp/ @cyberhunter-team
+/plugins/ @cyberhunter-team

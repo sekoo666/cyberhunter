@@ -1,0 +1,107 @@
+# CyberHunter OSINT Pro - Editor Configuration
+# إعدادات المحرر لضمان التناسق في التنسيق
+
+root = true
+
+# إعدادات عامة لجميع الملفات - General settings for all files
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+# ملفات Python - Python files
+[*.py]
+indent_style = space
+indent_size = 4
+max_line_length = 88
+continuation_indent_size = 4
+
+# ملفات YAML - YAML files
+[*.{yml,yaml}]
+indent_style = space
+indent_size = 2
+
+# ملفات JSON - JSON files
+[*.json]
+indent_style = space
+indent_size = 2
+
+# ملفات TOML - TOML files
+[*.toml]
+indent_style = space
+indent_size = 4
+
+# ملفات Markdown - Markdown files
+[*.md]
+trim_trailing_whitespace = false
+max_line_length = off
+
+# ملفات HTML - HTML files
+[*.html]
+indent_style = space
+indent_size = 2
+
+# ملفات CSS - CSS files
+[*.css]
+indent_style = space
+indent_size = 2
+
+# ملفات JavaScript - JavaScript files
+[*.js]
+indent_style = space
+indent_size = 2
+
+# ملفات SQL - SQL files
+[*.sql]
+indent_style = space
+indent_size = 2
+
+# ملفات التكوين - Configuration files
+[*.{ini,cfg,conf}]
+indent_style = space
+indent_size = 4
+
+# ملفات Docker - Docker files
+[Dockerfile*]
+indent_style = space
+indent_size = 2
+
+# ملفات Makefile - Makefile
+[Makefile]
+indent_style = tab
+
+# ملفات Shell - Shell scripts
+[*.{sh,bash}]
+indent_style = space
+indent_size = 2
+
+# ملفات Batch - Batch files
+[*.{bat,cmd}]
+indent_style = space
+indent_size = 2
+
+# ملفات PowerShell - PowerShell files
+[*.ps1]
+indent_style = space
+indent_size = 2
+
+# ملفات XML - XML files
+[*.xml]
+indent_style = space
+indent_size = 2
+
+# ملفات التكوين الخاصة - Special configuration files
+[.gitignore]
+indent_style = space
+indent_size = 2
+
+[.dockerignore]
+indent_style = space
+indent_size = 2
+
+[.pre-commit-config.yaml]
+indent_style = space
+indent_size = 2
