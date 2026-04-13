@@ -49,7 +49,7 @@ dependencies = [
     "instaloader>=4.10.0",
     "pyqtgraph>=0.13.0",
     "networkx>=3.0",
-    "matplotlib>=3.6.0",
+    "matplotlib>=3.9.4",
     "fpdf2>=2.7.0",
     "python-dotenv>=1.0.0",
 ]
