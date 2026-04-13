@@ -47,7 +47,7 @@ dependencies = [
     "pytesseract>=0.3.10",
     "facebook-scraper>=0.2.50",
     "instaloader>=4.10.0",
-    "pyqtgraph>=0.13.0",
+    "pyqtgraph>=0.13.7",
     "networkx>=3.0",
     "matplotlib>=3.6.0",
     "fpdf2>=2.7.0",
@@ -67,7 +67,7 @@ dev = [
 gui = [
     "PyQt5>=5.15.0",
     "qasync>=0.28.0",
-    "pyqtgraph>=0.13.0",
+    "pyqtgraph>=0.13.7",
 ]
 ai = [
     "openai>=1.0.0",
